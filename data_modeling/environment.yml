@@ -1,0 +1,14 @@
+name: dsbench-evals
+channels:
+  - defaults
+dependencies:
+  - python=3.11
+  - numpy
+  - pandas
+  - scikit-learn
+  - scipy
+  - pexpect
+  - pyyaml
+variables:
+prefix:
+platforms:

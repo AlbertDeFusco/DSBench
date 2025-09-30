@@ -1,0 +1,60 @@
+cells:
+- celltype: markdown
+  id: description
+  source: "Description  \nKaggle competitions are incredibly fun and rewarding, but\
+    \ they can also be intimidating for people who are relatively new in their data\
+    \ science journey. In the past, we've launched many Playground competitions that\
+    \ are more approachable than our Featured competitions and thus, more beginner-friendly.\
+    \ \n\nIn order to have a more consistent offering of these competitions for our\
+    \ community, we're trying a new experiment in 2021. We'll be launching month-long\
+    \ tabular Playground competitions on the 1st of every month and continue the experiment\
+    \ as long as there's sufficient interest and participation. \n\nThe goal of these\
+    \ competitions is to provide a fun, and approachable for anyone, tabular dataset.\
+    \ These competitions will be great for people looking for something in between\
+    \ the Titanic Getting Started competition and a Featured competition. If you're\
+    \ an established competitions master or grandmaster, these probably won't be much\
+    \ of a challenge for you. We encourage you to avoid saturating the leaderboard.\
+    \ \n\nFor each monthly competition, we'll be offering Kaggle Merchandise for the\
+    \ top three teams. And finally, because we want these competitions to be more\
+    \ about learning, we're limiting team sizes to 3 individuals. \n\nThe dataset\
+    \ used for this competition is based on a real dataset but has synthetic-generated\
+    \ aspects to it. The original dataset deals with predicting air pollution in a\
+    \ city via various input sensor values (e.g., a time series). \n\nGood luck and\
+    \ have fun! For ideas on how to improve your score, check out the Intro to Machine\
+    \ Learning and Intermediate Machine Learning courses on Kaggle Learn.\n\nEvaluation\
+    \  \nSubmissions are evaluated using the mean column-wise root mean squared logarithmic\
+    \ error. \n\nThe RMSLE for a single column calculated as: \n\\[ \\sqrt{\\frac{1}{n}\
+    \ \\sum_{i=1}^n (\\log(p_i + 1) - \\log(a_i+1))^2 }\\] \n\nwhere:  \n- \\( n \\\
+    ) is the total number of observations \n- \\( p_i \\) is your prediction \n- \\\
+    ( a_i \\) is the actual value \n- \\( \\log(x) \\) is the natural logarithm of\
+    \ \\( x \\)\n\nThe final score is the mean of the RMSLE over all columns, in this\
+    \ case, 3.\n\nSubmission File  \nFor each ID in the test set, you must predict\
+    \ a probability for the TARGET variable. The file should contain a header and\
+    \ have the following format:  \n\n```\ndate_time,target_carbon_monoxide,target_benzene,target_nitrogen_oxides\n\
+    2011-01-01 01:00:00,2.0,10.0,300.0 \n2011-01-01 02:00:00,2.0,10.0,300.0 \n2011-01-01\
+    \ 03:00:00,2.0,10.0,300.0 \n...\n```\n\nDataset Description  \nIn this competition,\
+    \ you are predicting the values of air pollution measurements over time, based\
+    \ on basic weather information (temperature and humidity) and the input values\
+    \ of 5 sensors. \n\nThe three target values to you to predict are:  \n- target_carbon_monoxide\
+    \ \n- target_benzene \n- target_nitrogen_oxides\n\nFiles  \n- train.csv - the\
+    \ training data, including the weather data, sensor data, and values for the 3\
+    \ targets.\n- test.csv - the same format as train.csv, but without the target\
+    \ value; your task is to predict the value for each of these targets.\n- sample_submission.csv\
+    \ - a sample submission file in the correct format."
+- celltype: ai
+  id: prompt
+  source: 'You are a data scientist. I have a data modeling task.
+
+    You must give me the predicted results as a CSV file as detailed
+
+    in the following content.  Don''t ask me any questions. I provide
+
+    you with three files.  One is training data, one is test data.
+
+    There is also a sample file for submission
+
+    '
+metadata:
+  description: Performs data modeling using DSBench data sets
+  runtime: python3
+  title: DSBench AI Agent modeling

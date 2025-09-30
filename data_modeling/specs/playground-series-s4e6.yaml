@@ -1,0 +1,35 @@
+cells:
+- celltype: markdown
+  id: description
+  source: "Evaluation  \nSubmissions are evaluated using the accuracy score.\n\nSubmission\
+    \ File  \nFor each id row in the test set, you must predict the class value of\
+    \ the Target, which is a categorical academic risk assessment. The file should\
+    \ contain a header and have the following format:\n\nid, Target  \n76518, Graduate\
+    \  \n76519, Graduate  \n76520, Graduate  \netc.\n\nDataset Description  \nThe\
+    \ dataset for this competition (both train and test) was generated from a deep\
+    \ learning model trained on the Predict Students' Dropout and Academic Success\
+    \ dataset. Feature distributions are close to, but not exactly the same, as the\
+    \ original. Feel free to use the original dataset as part of this competition,\
+    \ both to explore differences as well as to see whether incorporating the original\
+    \ in training improves model performance. Please refer to the original dataset\
+    \ for feature explanations.\n\nFiles  \n- train.csv - the training dataset; Target\
+    \ is the categorical target  \n- test.csv - the test dataset; your objective is\
+    \ to predict the class of Target for each row  \n- sample_submission.csv - a sample\
+    \ submission file in the correct format"
+- celltype: ai
+  id: prompt
+  source: 'You are a data scientist. I have a data modeling task.
+
+    You must give me the predicted results as a CSV file as detailed
+
+    in the following content.  Don''t ask me any questions. I provide
+
+    you with three files.  One is training data, one is test data.
+
+    There is also a sample file for submission
+
+    '
+metadata:
+  description: Performs data modeling using DSBench data sets
+  runtime: python3
+  title: DSBench AI Agent modeling

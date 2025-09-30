@@ -1,0 +1,42 @@
+cells:
+- celltype: markdown
+  id: description
+  source: "Description  \nAt Santander, our mission is to help people and businesses\
+    \ prosper. We are always looking for ways to help our customers understand their\
+    \ financial health and identify which products and services might help them achieve\
+    \ their monetary goals. Our data science team is continually challenging our machine\
+    \ learning algorithms, working with the global data science community to make\
+    \ sure we can more accurately identify new ways to solve our most common challenge,\
+    \ binary classification problems such as: is a customer satisfied? Will a customer\
+    \ buy this product? Can a customer pay this loan? \n\nIn this challenge, we invite\
+    \ Kagglers to help us identify which customers will make a specific transaction\
+    \ in the future, irrespective of the amount of money transacted. The data provided\
+    \ for this competition has the same structure as the real data we have available\
+    \ to solve this problem.\n\nEvaluation  \nSubmissions are evaluated on the area\
+    \ under the ROC curve between the predicted probability and the observed target.\
+    \ \n\nSubmission File  \nFor each Id in the test set, you must make a binary prediction\
+    \ of the target variable. The file should contain a header and have the following\
+    \ format: \n```\nID_code,target\ntest_0,0\ntest_1,1\ntest_2,0\netc.\n```\n\nDataset\
+    \ Description\nYou are provided with an anonymized dataset containing numeric\
+    \ feature variables, the binary target column, and a string ID_code column. The\
+    \ task is to predict the value of the target column in the test set.\n\nFile descriptions\
+    \  \n- train.csv - the training set.\n- test.csv - the test set. The test set\
+    \ contains some rows which are not included in scoring.\n- sample_submission.csv\
+    \ - a sample submission file in the correct format."
+- celltype: ai
+  id: prompt
+  source: 'You are a data scientist. I have a data modeling task.
+
+    You must give me the predicted results as a CSV file as detailed
+
+    in the following content.  Don''t ask me any questions. I provide
+
+    you with three files.  One is training data, one is test data.
+
+    There is also a sample file for submission
+
+    '
+metadata:
+  description: Performs data modeling using DSBench data sets
+  runtime: python3
+  title: DSBench AI Agent modeling

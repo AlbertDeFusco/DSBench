@@ -1,0 +1,36 @@
+cells:
+- celltype: markdown
+  id: description
+  source: "Evaluation  \nSubmissions are scored on the Median Absolute Error (MedAE).\
+    \ MedAE is defined as:  \nMedAE(y, y\u0302) = median(|yi - y\u0302i|, \u2026 ,\
+    \ |yn - y\u0302n|)  \nwhere y\u0302i is the predicted value and yi is the ground\
+    \ truth for each observation i.\n\nSubmission File  \nFor each id row in the test\
+    \ set, you must predict the value for the target Hardness. The file should contain\
+    \ a header and have the following format:  \nid, Hardness  \n10407, 4.647  \n\
+    10408, 4.647  \n10409, 4.647  \netc.\n\nDataset Description  \nThe dataset for\
+    \ this competition (both train and test) was generated from a deep learning model\
+    \ trained on the Prediction of Mohs Hardness with Machine Learning dataset. Feature\
+    \ distributions are close to, but not exactly the same, as the original. Feel\
+    \ free to use the original dataset as part of this competition, both to explore\
+    \ differences as well as to see whether incorporating the original in training\
+    \ improves model performance.\n\nFiles  \ntrain.csv - the training dataset; Hardness\
+    \ is the continuous target  \ntest.csv - the test dataset; your objective is to\
+    \ predict the value of Hardness  \nsample_submission.csv - a sample submission\
+    \ file in the correct format"
+- celltype: ai
+  id: prompt
+  source: 'You are a data scientist. I have a data modeling task.
+
+    You must give me the predicted results as a CSV file as detailed
+
+    in the following content.  Don''t ask me any questions. I provide
+
+    you with three files.  One is training data, one is test data.
+
+    There is also a sample file for submission
+
+    '
+metadata:
+  description: Performs data modeling using DSBench data sets
+  runtime: python3
+  title: DSBench AI Agent modeling

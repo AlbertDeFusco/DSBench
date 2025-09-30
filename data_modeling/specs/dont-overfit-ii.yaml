@@ -1,0 +1,46 @@
+cells:
+- celltype: markdown
+  id: description
+  source: "Description  \nLong ago, in the distant, fragrant mists of time, there\
+    \ was a competition\u2026 It was not just any competition. It was a competition\
+    \ that challenged mere mortals to model a 20,000x200 matrix of continuous variables\
+    \ using only 250 training samples\u2026 without overfitting. Data scientists \u2015\
+    \ including Kaggle's very own Will Cukierski \u2015 competed by the hundreds.\
+    \ Legends were made. (Will took 5th place, and eventually ended up working at\
+    \ Kaggle!) People overfit like crazy. It was a Kaggle-y, data science-y madhouse.\
+    \ \n\nSo\u2026 we're doing it again.  \nDon't Overfit II: The Overfittening  \n\
+    This is the next logical step in the evolution of weird competitions. Once again\
+    \ we have 20,000 rows of continuous variables, and a mere handful of training\
+    \ samples. Once again, we challenge you not to overfit. Do your best, model without\
+    \ overfitting, and add, perhaps, to your own legend. In addition to bragging rights,\
+    \ the winner also gets swag. Enjoy!  \n\nAcknowledgments  \nWe hereby salute the\
+    \ hard work that went into the original competition, created by Phil Brierly.\
+    \ Thank you!\n\nEvaluation  \nSubmissions are evaluated using AUC ROC between\
+    \ the predicted target and the actual target value.  \n\nSubmission File  \nFor\
+    \ each id in the test set, you must predict a probability for the target variable.\
+    \ The file should contain a header and have the following format:\n```\nid,target\
+    \  \n300,0  \n301,0  \n302,0  \n303,0  \n304,0  \n305,0  \n306,0  \n307,0  \n\
+    308,0  \n```\n\nDataset Description  \nWhat am I predicting?  \nYou are predicting\
+    \ the binary target associated with each row, without overfitting to the minimal\
+    \ set of training examples provided.\n\nFiles  \n- train.csv - the training set.\
+    \ 250 rows.  \n- test.csv - the test set. 19,750 rows.  \n- sample_submission.csv\
+    \ - a sample submission file in the correct format\n\nColumns  \n- id - sample\
+    \ id  \n- target - a binary target of mysterious origin  \n- 0-299 - continuous\
+    \ variables"
+- celltype: ai
+  id: prompt
+  source: 'You are a data scientist. I have a data modeling task.
+
+    You must give me the predicted results as a CSV file as detailed
+
+    in the following content.  Don''t ask me any questions. I provide
+
+    you with three files.  One is training data, one is test data.
+
+    There is also a sample file for submission
+
+    '
+metadata:
+  description: Performs data modeling using DSBench data sets
+  runtime: python3
+  title: DSBench AI Agent modeling

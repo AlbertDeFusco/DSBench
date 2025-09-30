@@ -1,0 +1,42 @@
+cells:
+- celltype: markdown
+  id: description
+  source: "Description  \nThis competition is provided as a way to explore different\
+    \ time series techniques on a relatively simple and clean dataset. You are given\
+    \ 5 years of store-item sales data and asked to predict 3 months of sales for\
+    \ 50 different items at 10 different stores. \n\nWhat's the best way to deal with\
+    \ seasonality? Should stores be modeled separately, or can you pool them together?\
+    \ Does deep learning work better than ARIMA? Can either beat xgboost? This is\
+    \ a great competition to explore different models and improve your skills in forecasting.\n\
+    \nEvaluation  \nSubmissions are evaluated on SMAPE between forecasts and actual\
+    \ values. We define SMAPE = 0 when the actual and predicted values are both 0.\n\
+    \nKernel Submissions  \nYou can only make submissions directly from Kaggle Kernels.\
+    \ By adding your teammates as collaborators on a kernel, you can share and edit\
+    \ code privately with them.\n\nSubmission File  \nFor each id in the test set,\
+    \ you must predict a probability for the sales variable. The file should contain\
+    \ a header and have the following format:  \nid,sales  \n0,35  \n1,22  \n2,5 \
+    \ \netc.\n\nDataset Description  \nThe objective of this competition is to predict\
+    \ 3 months of item-level sales data at different store locations.\n\nFile descriptions\
+    \  \ntrain.csv  \n- Training data  \ntest.csv  \n- Test data (Note: the Public/Private\
+    \ split is time based)  \nsample_submission.csv  \n- A sample submission file\
+    \ in the correct format  \n\nData fields  \ndate  \n- Date of the sale data. There\
+    \ are no holiday effects or store closures.  \nstore  \n- Store ID  \nitem  \n\
+    - Item ID  \nsales  \n- Number of items sold at a particular store on a particular\
+    \ date."
+- celltype: ai
+  id: prompt
+  source: 'You are a data scientist. I have a data modeling task.
+
+    You must give me the predicted results as a CSV file as detailed
+
+    in the following content.  Don''t ask me any questions. I provide
+
+    you with three files.  One is training data, one is test data.
+
+    There is also a sample file for submission
+
+    '
+metadata:
+  description: Performs data modeling using DSBench data sets
+  runtime: python3
+  title: DSBench AI Agent modeling
